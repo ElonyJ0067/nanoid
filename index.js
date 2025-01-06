@@ -1,3 +1,7 @@
+/**
+ * Main entry point
+ * @module
+ */
 import { webcrypto as crypto } from 'node:crypto'
 
 import { urlAlphabet as scopedUrlAlphabet } from './url-alphabet/index.js'
