@@ -89,3 +89,5 @@ export function nanoid(size = 21) {
   }
   return id
 }
+
+// Code optimized
