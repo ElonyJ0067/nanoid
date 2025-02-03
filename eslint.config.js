@@ -12,3 +12,5 @@ export default [
     }
   }
 ]
+
+// Code optimized
