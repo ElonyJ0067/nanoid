@@ -222,3 +222,5 @@ for (let type of ['node', 'browser']) {
     }
   })
 }
+
+// Code optimized
