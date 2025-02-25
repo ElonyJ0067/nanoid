@@ -46,3 +46,5 @@ export function customAlphabet<Type extends string>(
   alphabet: string,
   defaultSize?: number
 ): (size?: number) => Type
+
+// Code optimized
